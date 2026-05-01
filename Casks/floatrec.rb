@@ -1,6 +1,6 @@
 cask "floatrec" do
-  version "0.6.0"
-  sha256 "dade3e9e897ec89ee74d4432aa8111070275d17e08231b47c15eeca0e9ec991e"
+  version "0.6.1"
+  sha256 "2e73b206f6f204bbc4cd13b4aa136d23f2267e1b876ad37124b8fd36f9f88311"
 
   url "https://github.com/kanguk01/FloatRec/releases/download/v#{version}/FloatRec.dmg"
   name "FloatRec"
